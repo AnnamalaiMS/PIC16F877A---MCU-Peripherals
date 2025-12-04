@@ -1,0 +1,6 @@
+*.pdsbak
+*.pdsprj.ZERO_BOOK_13.magic.workspace
+.vscode/
+.git/
+*/Backup/*
+Backup/

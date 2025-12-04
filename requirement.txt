@@ -1,0 +1,4 @@
+PIC16F877A Microcontroller
+Proteus 8 Professional
+USB PIC Programmer (PICkit3/PICkit4)
+Git & VS Code
